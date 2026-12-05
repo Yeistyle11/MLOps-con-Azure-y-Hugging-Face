@@ -33,3 +33,13 @@ variable "github_repo" {
   type        = string
   description = "GitHub repository."
 }
+
+variable "github_owner_id" {
+  type        = string
+  description = "Numeric GitHub owner ID (immutable OIDC subject)."
+}
+
+variable "github_repo_id" {
+  type        = string
+  description = "Numeric GitHub repository ID (immutable OIDC subject)."
+}
