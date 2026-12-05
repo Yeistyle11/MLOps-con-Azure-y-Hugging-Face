@@ -292,6 +292,8 @@ az ml job cancel --name <JOB_NAME> \
 
 # Destruye los módulos en el orden inverso de sus dependencias:
 just destroy-all
+
+terraform destroy
 ```
 
 Verifica que no quedan recursos del taller:
